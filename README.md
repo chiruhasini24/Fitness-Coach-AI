@@ -2,6 +2,12 @@
 
 A student web-development + machine-learning project that predicts a workout category and intensity, then generates a starter workout plan.
 
+## Live Demo
+
+Try the application here:
+
+[FitnessCoach AI - Live Website](https://fitness-coach-ai-12vs.onrender.com)
+
 ## What is included?
 
 - Responsive HTML/CSS/JavaScript frontend
