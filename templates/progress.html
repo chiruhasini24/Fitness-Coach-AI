@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}My Progress | FitnessCoach AI{% endblock %}{% block crumb %}MY PROGRESS{% endblock %}
+{% block content %}
+<div class="page-heading"><div class="eyebrow"><i></i> YOUR FITNESS ACTIVITY</div><h1>Consistency is <em>progress.</em></h1><p>Review the workout plans you have generated recently and keep building your routine.</p></div>
+<div class="progress-summary"><article><span>RECENT PLANS</span><strong id="planCount">0</strong><small>Saved workout plans</small></article><article><span>LAST WORKOUT GOAL</span><strong id="lastGoal">—</strong><small>From your latest plan</small></article><article><span>LAST ML CATEGORY</span><strong id="lastCategory">—</strong><small>Latest model prediction</small></article></div>
+<div class="history-panel panel"><div class="panel-heading"><div><span>YOUR ACTIVITY</span><h2>Recently generated plans</h2></div><button class="outline-btn" id="refreshHistory">↻ Refresh</button></div><div class="history-list" id="historyList"><div class="empty-history">Loading your workout history…</div></div></div>
+<div class="notice"><span>✦</span><p><b>Build a routine you can maintain.</b> Progress is about regular, sustainable activity—not pushing through pain or trying to change everything at once.</p></div>
+{% endblock %}
+{% block scripts %}<script>window.FITNESS_PAGE='progress';</script>{% endblock %}
